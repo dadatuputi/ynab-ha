@@ -241,6 +241,16 @@ Changes are seen at each poll, so several changes between two polls are grouped 
 
 ---
 
+## 🧪 Running the tests
+
+```sh
+pip install -r requirements_test.txt   # Python 3.13
+pytest -q
+```
+
+The tests use pytest-homeassistant-custom-component and never call the YNAB API. GitHub
+runs them on every push and pull request (`.github/workflows/tests.yml`).
+
 ## 🔄 Recent Updates
 
 ### 💰 Version 1.5.2 Update
