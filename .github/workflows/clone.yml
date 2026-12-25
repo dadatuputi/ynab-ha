@@ -7,6 +7,8 @@ on:
 
 jobs:
   build:
+    # Needs the upstream repository's SECRET_TOKEN; a fork has none, so it would fail daily
+    if: github.repository == 'DeLuca21/ynab-ha'
     runs-on: ubuntu-latest
 
     steps:
